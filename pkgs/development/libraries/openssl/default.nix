@@ -471,6 +471,9 @@ in
 
     extraMeta = {
       license = lib.licenses.asl20;
+      knownVulnerabilities = [
+        "OpenSSL 3.0 reaches end of life on 2026/09/07 and will not receive security fixes after that date. Migrate to openssl_3_5 or openssl_3_6. See https://openssl-library.org/policies/general/versioning-policy/"
+      ];
     };
   };
 
