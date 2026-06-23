@@ -597,6 +597,15 @@ in
         type = types.bool;
         description = ''
           Enable recommended TLS settings.
+
+          When enabled, configures hybrid post-quantum key exchange
+          (X25519MLKEM768) alongside classical ECDHE groups, TLS 1.2+,
+          session hardening, and Mozilla Intermediate-compatible ciphers.
+
+          Hybrid PQC key exchange protects today's TLS sessions against
+          future quantum "harvest-now, decrypt-later" attacks and is
+          required by ANSSI (France) for certification from 2027 and by
+          US Executive Order 14409 for federal systems by 2030.
         '';
       };
 
